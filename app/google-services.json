@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650822301936",
+    "project_id": "ac2mob-f670b",
+    "storage_bucket": "ac2mob-f670b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650822301936:android:a06d66d6c3bd706ee5ea35",
+        "android_client_info": {
+          "package_name": "com.facens.ac2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIRH3ZtMeZoTeq6pVph0MddUHxATIwPao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
